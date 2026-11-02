@@ -78,3 +78,35 @@ B4-->A5
 B1-."evaluation logs".->A6
 B2-.feedback.->A6
 B3-.metrics.->A6
+
+
+I have a 3-slide PowerPoint deck: [FILE NAME].pptx. Please make the text edits below and nothing else.
+
+Rules:
+- Keep the existing layout, positions, fonts, font sizes, colors, lines and slide numbers exactly as they are.
+- Do not add or remove slides, shapes or images, except the one new footer line on slide 2 described below.
+- After editing, check every changed text box for overflow or awkward wrapping. If text no longer fits, adjust the box height slightly within the existing layout, but do not shrink the font below the size used by the surrounding text.
+- Save the result as [FILE NAME]_v2.pptx, then render each slide to an image and confirm visually that nothing overlaps or overflows.
+
+Slide 1 ("Unified Digital Front Door"):
+1. In the "Specialized agents" list, replace "Quote coordination" with "Quoting", so the line reads:
+   "Intake and evidence • Quoting"
+   "Installation and servicing • Insights"
+
+Slide 2 ("Solution Architecture"):
+2. Row 02 "Deterministic orchestration": change the description to
+   "Conversation intent • Durable workflow • Journey playbooks • Case milestones"
+3. Row 03 "AI agents + journey skills": change "Exceptions" to "Exception" (singular). Leave the rest of the agent list unchanged.
+4. Row 04 "Decision and tool controls": change "Versioned rules" to "Versioned business rules", so the description reads
+   "Versioned business rules • Entitlements • AI, MCP and A2A gateways"
+5. Row 05 "Enterprise execution": change "Capability servers" to "Capability servers (SAMx, UP&UP, benefits engine)", so the description reads
+   "Capability servers (SAMx, UP&UP, benefits engine) • Systems of record • Notices • Callbacks"
+   If this no longer fits on one line, allow it to wrap to two lines within the row, matching how row 03 wraps.
+6. Add one new line below the five rows, styled like the closing line on slide 1 (bold, dark navy, same font), aligned to the left edge of the rows:
+   "Safety net across every layer: human handoff with full context and LingoScope operability"
+
+Slide 3 ("Quote To Install Journey"):
+7. In step 2 "Gather", change the description to
+   "Intake and Evidence agents request facts, validate inputs and extract documents; rules confirm the segment and path"
+
+When you're done, list each change you made and confirm that no other text, styling or layout changed.
